@@ -1,0 +1,22 @@
+/* Custom ImageGen Prompt Extension Styles */
+
+.custom-imagegen-prompt-settings {
+    margin-top: 10px;
+}
+
+.custom-imagegen-prompt-block {
+    margin-bottom: 10px;
+}
+
+.custom-imagegen-prompt-block textarea {
+    width: 100%;
+    resize: vertical;
+    min-height: 100px;
+}
+
+.custom-imagegen-hint {
+    display: block;
+    margin-top: 4px;
+    opacity: 0.7;
+    font-style: italic;
+}
